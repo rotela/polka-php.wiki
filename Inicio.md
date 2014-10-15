@@ -26,6 +26,7 @@ Polka-php es un marco de desarrollo echo en y para php. Permite desarrollar apli
 ### Es para ti si quieres
 
 * Pequeña curva de aprendizaje
+* Poca (casi nada) configuración
 * Un marco de desarrollo pequeño y poderoso
 * Excelente rendimiento
 * Amplia compatibilidad con los alojamientos estándar
