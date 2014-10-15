@@ -1,3 +1,3 @@
 # Bienvenido al wiki de Polka-php!
 ## Marco de desarrollo (framework)
-Polka-php es un marco de desarrollo echo en y para php. Permite desarrollar aplicaciones en php mucho más rápido de que hacer desde cero. Polka brinda muchos herramientas para el desarrollo del mismo.
+Polka-php es un marco de desarrollo echo en y para php. Permite desarrollar aplicaciones mucho más rápido ya que no es necesario empezar desde cero. Polka-php brinda varias herramientas para el desarrollo del aplicaciones, cuenta con poderosas librerías, ayudantes y varios componentes que hará más placentero escribir código, dejando que programador se concentre en la lógica de negocio y no en la estructura. Polka-php brinda una estructura básica pero poderosa sobre la cual se puede desarrollar aplicaciones básicas como complejas.
