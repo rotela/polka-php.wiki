@@ -9,12 +9,10 @@ Polka-php es un marco de desarrollo echo en y para php. Permite desarrollar apli
 * Url limpias (amigables)
 * Manejos de formularios
 * Manejos de seguridad
-* Disparadores, hack's...
+* Disparadores, hachas...
 * Librerías, Ayudantes propias y privadas
 * y muchas otras...
-
 ### Soporte para base de datos
-
 * Mysql 3, 4 y 5
 * PostgreSQL
 * Oracle CAll Interface
@@ -22,9 +20,7 @@ Polka-php es un marco de desarrollo echo en y para php. Permite desarrollar apli
 * ODBC v3
 * Microsoft SQL Server / SQL Azure
 * [otros](http://php.net/manual/es/pdo.drivers.php)
-
 ### Es para ti si quieres
-
 * Pequeña curva de aprendizaje
 * Poca (casi nada) configuración
 * Un marco de desarrollo pequeño y poderoso
