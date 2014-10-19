@@ -1,11 +1,6 @@
 # Conceptos
 ## Modelo, Vista, Controlador (MVC)
 Polka-php utiliza el paradigma mvc, aunque el orden de importancia seria c(m-v/v-m), ya que es el controlador el componente principal de la aplicación, éste marco de desarrollo puede funcionar con tan solo un controlador.
-            Controlador
-           /           \
-          /             \
-         /               \
-      Vista ----------- Modelo 
 
 ### Controlador
 Es el encargado principal de ejecutar las acciones del usuario, usualmente el controlador responderá al usuario con una vista, o hará peticiones a la base de datos si éste lo requiera.
