@@ -1,5 +1,5 @@
 # Estructura de archivos
-Polka-php básicamente se conforma de 2 capetas principales, la de nombre `aplicación` y `sistema`, como indican sus nombre, la de `aplicacion` contiene todos los archivo/ficheros necesario para realizar la aplicación en curso y la de `sistema`, ésta última es la más importante, ya que en ella se encuentran los ficheros que hacen funcionar al Marco de desarrollo Polka-php.
+Polka-php básicamente se conforma de 2 capetas principales, la de nombre `aplicacion` y `sistema`, como indican sus nombres, la de `aplicacion` contiene todos los archivos/ficheros necesarios para realizar la aplicación en curso y la de `sistema`, ésta última es la más importante, ya que en ella se encuentran los ficheros que hacen funcionar al Marco de desarrollo Polka-php.
 A continuación se describen mejor cada uno de los componentes del directorio.
 
 ## Aplicación
